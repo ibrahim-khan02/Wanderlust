@@ -1,0 +1,4 @@
+{
+    "editor.linkedEditing": false,
+    "python.analysis.indexing.followSymlinkedFolders": true
+}
